@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Saka-STR8</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Saka-STR8 🌾</h1>
+
+  <button id="connectWallet">Connect Freighter Wallet</button>
+  <p id="walletAddress"></p>
+
+  <div class="card">
+    <h2>Create Order</h2>
+    <input id="orderId" placeholder="Order ID" />
+    <input id="farmer" placeholder="Farmer Address" />
+    <input id="amount" placeholder="Amount" />
+    <button id="createOrderBtn">Create Order</button>
+  </div>
+
+  <div class="card">
+    <h2>Confirm Delivery</h2>
+    <input id="confirmOrderId" placeholder="Order ID" />
+    <button id="confirmDeliveryBtn">Confirm Delivery</button>
+  </div>
+
+  <div class="card">
+    <h2>Get Order</h2>
+    <input id="getOrderId" placeholder="Order ID" />
+    <button id="getOrderBtn">Fetch</button>
+    <pre id="output"></pre>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
